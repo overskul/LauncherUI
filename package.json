@@ -1,0 +1,48 @@
+{
+  "name": "launcherui",
+  "version": "0.0.1",
+  "description": "A Launcher UI for BridgeLauncher",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/overskul/LauncherUI.git"
+  },
+  "keywords": [
+    "launcher",
+    "ui",
+    "BridgeLauncher"
+  ],
+  "author": "overskul",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/overskul/LauncherUI/issues"
+  },
+  "homepage": "https://github.com/overskul/LauncherUI#readme",
+  "scripts": {
+    "build": "webpack --config webpack.config.js",
+    "dev": "webpack serve --mode development"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/plugin-transform-block-scoping": "^7.28.5",
+    "@babel/plugin-transform-runtime": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-typescript": "^7.28.5",
+    "babel-loader": "^10.0.0",
+    "core-js": "3.22",
+    "css-loader": "^7.1.2",
+    "html-inline-script-webpack-plugin": "^3.2.1",
+    "html-webpack-plugin": "^5.6.4",
+    "sass": "^1.93.2",
+    "sass-loader": "^16.0.6",
+    "style-loader": "^4.0.0",
+    "typescript": "^5.9.3",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.28.4",
+    "html-tag-js": "^2.4.16"
+  }
+}
